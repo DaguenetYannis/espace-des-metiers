@@ -1,0 +1,251 @@
+department,year,target_pcs,target_label,current_density,opportunity_rank,present_contributors_count,missing_bridges_count,reason
+93,2018,376A,Cadres des marchés financiers,0.725305,1,0,0,no_present_contributors_or_missing_bridges
+93,2019,376A,Cadres des marchés financiers,0.721254,1,0,0,no_present_contributors_or_missing_bridges
+69,2019,375A,Cadres de la publicité,0.719032,1,1,0,no_missing_bridges
+93,2021,376A,Cadres des marchés financiers,0.709402,1,0,0,no_present_contributors_or_missing_bridges
+93,2020,376A,Cadres des marchés financiers,0.709214,1,0,0,no_present_contributors_or_missing_bridges
+69,2022,375A,Cadres de la publicité,0.703807,1,1,0,no_missing_bridges
+13,2021,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.702984,1,0,1,no_present_contributors
+69,2018,375A,Cadres de la publicité,0.702235,1,1,0,no_missing_bridges
+69,2021,375A,Cadres de la publicité,0.701177,1,1,0,no_missing_bridges
+13,2022,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.692098,1,0,1,no_present_contributors
+13,2020,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.688381,1,0,1,no_present_contributors
+93,2022,376A,Cadres des marchés financiers,0.686272,1,0,0,no_present_contributors_or_missing_bridges
+69,2020,376A,Cadres des marchés financiers,0.679508,1,0,0,no_present_contributors_or_missing_bridges
+33,2021,532C,Hommes du rang (sauf pompiers militaires)*,0.663971,1,1,0,no_missing_bridges
+69,2023,376A,Cadres des marchés financiers,0.662478,1,0,0,no_present_contributors_or_missing_bridges
+94,2020,375A,Cadres de la publicité,0.659279,1,1,0,no_missing_bridges
+13,2019,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.656491,1,0,1,no_present_contributors
+13,2018,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.650706,1,0,1,no_present_contributors
+94,2019,375A,Cadres de la publicité,0.64648,1,1,0,no_missing_bridges
+93,2023,376A,Cadres des marchés financiers,0.642097,1,0,0,no_present_contributors_or_missing_bridges
+94,2021,375A,Cadres de la publicité,0.641179,1,1,0,no_missing_bridges
+91,2022,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.636747,1,0,0,no_present_contributors_or_missing_bridges
+94,2022,375A,Cadres de la publicité,0.633931,1,1,0,no_missing_bridges
+91,2021,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.631035,1,0,0,no_present_contributors_or_missing_bridges
+91,2020,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.630762,1,0,0,no_present_contributors_or_missing_bridges
+42,2019,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.626991,1,0,0,no_present_contributors_or_missing_bridges
+42,2020,673C,"Ouvriers non qualifiés de montage, contrôle en mécanique et travail des métaux",0.624027,1,3,0,no_missing_bridges
+91,2018,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.618257,1,0,0,no_present_contributors_or_missing_bridges
+91,2019,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.616265,1,0,0,no_present_contributors_or_missing_bridges
+42,2021,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.612222,1,0,0,no_present_contributors_or_missing_bridges
+76,2019,628C,"Régleurs qualifiés d'équipements de fabrication (travail des métaux, mécanique)",0.608807,1,6,0,no_missing_bridges
+94,2023,375A,Cadres de la publicité,0.60872,1,1,0,no_missing_bridges
+42,2023,625A,"Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie",0.608036,1,6,0,no_missing_bridges
+01,2020,483A,"Agents de maîtrise en construction mécanique, travail des métaux",0.604747,1,5,0,no_missing_bridges
+42,2018,674A,"Ouvriers de production non qualifiés : chimie, pharmacie, plasturgie",0.603605,1,6,0,no_missing_bridges
+71,2021,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.598452,1,0,0,no_present_contributors_or_missing_bridges
+01,2021,626C,Opérateurs et ouvriers qualifiés des industries lourdes du bois et de la fabrication du papier-carton,0.58806,1,0,0,no_present_contributors_or_missing_bridges
+01,2022,483A,"Agents de maîtrise en construction mécanique, travail des métaux",0.586218,1,5,0,no_missing_bridges
+76,2021,673A,Ouvriers de production non qualifiés travaillant par enlèvement de métal,0.586078,1,5,0,no_missing_bridges
+01,2019,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.575569,1,0,0,no_present_contributors_or_missing_bridges
+27,2020,623D,Opérateurs qualifiés sur machine de soudage,0.574184,1,1,0,no_missing_bridges
+12,2023,554D,Vendeurs du commerce de fleurs,0.570549,1,6,0,no_missing_bridges
+75,2018,382A,Ingénieurs et cadres d'étude du bâtiment et des travaux publics,0.568724,1,2,0,no_missing_bridges
+49,2018,625A,"Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie",0.567822,1,6,0,no_missing_bridges
+28,2021,628B,"Electromécaniciens, électriciens qualifiés d'entretien : équipements industriels",0.56735,1,6,0,no_missing_bridges
+18,2019,628D,Régleurs qualifiés d'équipements de fabrication (hors travail des métaux et mécanique),0.565564,1,3,0,no_missing_bridges
+67,2023,624B,"Monteurs, metteurs au point très qualifiés d'ensembles mécaniques travaillant à l'unité ou en petite série",0.563244,1,2,0,no_missing_bridges
+26,2020,673C,"Ouvriers non qualifiés de montage, contrôle en mécanique et travail des métaux",0.560956,1,2,0,no_missing_bridges
+67,2022,474A,Dessinateurs en construction mécanique et travail des métaux,0.5609,1,5,0,no_missing_bridges
+60,2021,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.560283,1,0,0,no_present_contributors_or_missing_bridges
+01,2018,483A,"Agents de maîtrise en construction mécanique, travail des métaux",0.558369,1,5,0,no_missing_bridges
+76,2020,673A,Ouvriers de production non qualifiés travaillant par enlèvement de métal,0.55784,1,5,0,no_missing_bridges
+76,2018,673A,Ouvriers de production non qualifiés travaillant par enlèvement de métal,0.556578,1,5,0,no_missing_bridges
+76,2022,623D,Opérateurs qualifiés sur machine de soudage,0.556334,1,1,0,no_missing_bridges
+49,2019,623A,"Chaudronniers-tôliers industriels, opérateurs qualifiés du travail en forge, conducteurs qualifiés d'équipement de formage, traceurs qualifiés",0.553375,1,6,0,no_missing_bridges
+38,2022,626A,"Pilotes d'installation lourde des industries de transformation : métallurgie, production verrière, matériaux de construction",0.552089,1,2,0,no_missing_bridges
+67,2021,484B,"Agents de maîtrise en fabrication : métallurgie, matériaux lourds et autres industries de transformation",0.550573,1,6,0,no_missing_bridges
+61,2022,624F,Ouvriers qualifiés des traitements thermiques et de surface sur métaux,0.549883,1,6,0,no_missing_bridges
+67,2018,625A,"Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie",0.549037,1,6,0,no_missing_bridges
+78,2021,375A,Cadres de la publicité,0.547965,1,0,1,no_present_contributors
+27,2022,624F,Ouvriers qualifiés des traitements thermiques et de surface sur métaux,0.547714,1,6,0,no_missing_bridges
+75,2023,546D,Hôtesses de l'air et stewards,0.547703,1,0,0,no_present_contributors_or_missing_bridges
+60,2020,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.545784,1,0,0,no_present_contributors_or_missing_bridges
+28,2018,623G,Opérateurs qualifiés d'usinage des métaux sur autres machines (sauf moulistes),0.544607,1,6,0,no_missing_bridges
+38,2019,626C,Opérateurs et ouvriers qualifiés des industries lourdes du bois et de la fabrication du papier-carton,0.544545,1,0,0,no_present_contributors_or_missing_bridges
+78,2020,375A,Cadres de la publicité,0.542722,1,0,1,no_present_contributors
+76,2023,623D,Opérateurs qualifiés sur machine de soudage,0.542677,1,1,0,no_missing_bridges
+78,2019,375A,Cadres de la publicité,0.542382,1,0,1,no_present_contributors
+62,2018,634B,"Métalliers, serruriers qualifiés",0.542346,1,6,0,no_missing_bridges
+60,2019,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.540911,1,0,0,no_present_contributors_or_missing_bridges
+13,2023,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.540446,1,0,0,no_present_contributors_or_missing_bridges
+75,2021,546D,Hôtesses de l'air et stewards,0.54044,1,0,0,no_present_contributors_or_missing_bridges
+60,2018,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.540147,1,0,0,no_present_contributors_or_missing_bridges
+78,2023,375A,Cadres de la publicité,0.54005,1,0,1,no_present_contributors
+75,2020,546D,Hôtesses de l'air et stewards,0.539231,1,0,0,no_present_contributors_or_missing_bridges
+78,2022,375A,Cadres de la publicité,0.538774,1,0,1,no_present_contributors
+53,2023,673A,Ouvriers de production non qualifiés travaillant par enlèvement de métal,0.538562,1,5,0,no_missing_bridges
+27,2021,624F,Ouvriers qualifiés des traitements thermiques et de surface sur métaux,0.538268,1,6,0,no_missing_bridges
+75,2019,546D,Hôtesses de l'air et stewards,0.537076,1,0,0,no_present_contributors_or_missing_bridges
+80,2021,623E,Soudeurs manuels,0.536312,1,6,0,no_missing_bridges
+41,2022,626C,Opérateurs et ouvriers qualifiés des industries lourdes du bois et de la fabrication du papier-carton,0.535224,1,0,0,no_present_contributors_or_missing_bridges
+78,2018,375A,Cadres de la publicité,0.533395,1,0,1,no_present_contributors
+49,2023,626A,"Pilotes d'installation lourde des industries de transformation : métallurgie, production verrière, matériaux de construction",0.53312,1,2,0,no_missing_bridges
+02,2021,628G,Ouvriers qualifiés divers de type industriel,0.531239,1,6,0,no_missing_bridges
+72,2022,484B,"Agents de maîtrise en fabrication : métallurgie, matériaux lourds et autres industries de transformation",0.530823,1,6,0,no_missing_bridges
+72,2020,623D,Opérateurs qualifiés sur machine de soudage,0.530372,1,0,1,no_present_contributors
+38,2021,623D,Opérateurs qualifiés sur machine de soudage,0.528517,1,1,0,no_missing_bridges
+53,2020,626A,"Pilotes d'installation lourde des industries de transformation : métallurgie, production verrière, matériaux de construction",0.528451,1,2,0,no_missing_bridges
+92,2021,541B,"Agents d'accueil qualifiés, hôtesses d'accueil et d'information",0.5282,1,0,0,no_present_contributors_or_missing_bridges
+75,2022,546D,Hôtesses de l'air et stewards,0.527616,1,0,0,no_present_contributors_or_missing_bridges
+38,2020,474B,Techniciens de recherche-développement et des méthodes de fabrication en construction mécanique et travail des métaux,0.526842,1,4,0,no_missing_bridges
+72,2021,675B,Ouvriers de production non qualifiés du travail du bois et de l'ameublement,0.526572,1,2,0,no_missing_bridges
+59,2020,675A,"Ouvriers de production non qualifiés du textile et de la confection, de la tannerie-mégisserie et du travail du cuir",0.525847,1,4,0,no_missing_bridges
+27,2018,624F,Ouvriers qualifiés des traitements thermiques et de surface sur métaux,0.524173,1,6,0,no_missing_bridges
+49,2020,626C,Opérateurs et ouvriers qualifiés des industries lourdes du bois et de la fabrication du papier-carton,0.523019,1,0,0,no_present_contributors_or_missing_bridges
+92,2022,541B,"Agents d'accueil qualifiés, hôtesses d'accueil et d'information",0.522492,1,0,0,no_present_contributors_or_missing_bridges
+12,2018,691F,Ouvriers de l'exploitation forestière ou de la sylviculture,0.521473,1,0,0,no_present_contributors_or_missing_bridges
+41,2020,623A,"Chaudronniers-tôliers industriels, opérateurs qualifiés du travail en forge, conducteurs qualifiés d'équipement de formage, traceurs qualifiés",0.520498,1,6,0,no_missing_bridges
+65,2023,691F,Ouvriers de l'exploitation forestière ou de la sylviculture,0.519983,1,0,0,no_present_contributors_or_missing_bridges
+61,2018,476B,"Techniciens de l'industrie des matériaux souples, de l'ameublement et du bois",0.518555,1,5,0,no_missing_bridges
+30,2018,451G,Professions intermédiaires administratives des collectivités locales,0.518271,1,1,0,no_missing_bridges
+59,2021,231A,Chefs de grande entreprise de 500 salariés et plus,0.518023,1,0,0,no_present_contributors_or_missing_bridges
+72,2018,623D,Opérateurs qualifiés sur machine de soudage,0.517315,1,0,1,no_present_contributors
+85,2019,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.51702,1,0,0,no_present_contributors_or_missing_bridges
+49,2022,673C,"Ouvriers non qualifiés de montage, contrôle en mécanique et travail des métaux",0.516985,1,3,0,no_missing_bridges
+72,2023,484B,"Agents de maîtrise en fabrication : métallurgie, matériaux lourds et autres industries de transformation",0.515821,1,6,0,no_missing_bridges
+12,2019,691F,Ouvriers de l'exploitation forestière ou de la sylviculture,0.514689,1,0,0,no_present_contributors_or_missing_bridges
+44,2021,623D,Opérateurs qualifiés sur machine de soudage,0.512556,1,1,0,no_missing_bridges
+49,2021,673C,"Ouvriers non qualifiés de montage, contrôle en mécanique et travail des métaux",0.511911,1,3,0,no_missing_bridges
+92,2020,342F,Directeurs et chargés de recherche de la recherche publique,0.511152,1,0,0,no_present_contributors_or_missing_bridges
+31,2021,451B,Professions intermédiaires administratives de France Télécom (statut public),0.511123,1,0,0,no_present_contributors_or_missing_bridges
+85,2018,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.509978,1,0,0,no_present_contributors_or_missing_bridges
+15,2021,552A,Caissiers de magasin,0.509255,1,6,0,no_missing_bridges
+92,2018,342F,Directeurs et chargés de recherche de la recherche publique,0.508791,1,0,0,no_present_contributors_or_missing_bridges
+92,2019,342F,Directeurs et chargés de recherche de la recherche publique,0.50859,1,0,0,no_present_contributors_or_missing_bridges
+60,2022,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.50611,1,0,0,no_present_contributors_or_missing_bridges
+44,2022,622F,Bobiniers qualifiés,0.50578,1,0,0,no_present_contributors_or_missing_bridges
+44,2023,523A,Adjoints administratifs de la fonction publique (y c. enseignement)*,0.50183,1,0,0,no_present_contributors_or_missing_bridges
+44,2020,622F,Bobiniers qualifiés,0.500647,1,0,0,no_present_contributors_or_missing_bridges
+99,2021,375A,Cadres de la publicité,0.49976,1,1,0,no_missing_bridges
+85,2020,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.499285,1,0,0,no_present_contributors_or_missing_bridges
+92,2023,342F,Directeurs et chargés de recherche de la recherche publique,0.498822,1,0,0,no_present_contributors_or_missing_bridges
+38,2023,626A,"Pilotes d'installation lourde des industries de transformation : métallurgie, production verrière, matériaux de construction",0.498819,1,2,0,no_missing_bridges
+971,2019,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.497024,1,0,0,no_present_contributors_or_missing_bridges
+31,2019,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.496884,1,0,0,no_present_contributors_or_missing_bridges
+33,2018,652B,Dockers,0.496105,1,0,0,no_present_contributors_or_missing_bridges
+971,2023,561C,"Serveurs, commis de restaurant, garçons non qualifiés",0.495678,1,2,0,no_missing_bridges
+33,2020,652B,Dockers,0.495107,1,0,0,no_present_contributors_or_missing_bridges
+85,2022,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.493489,1,0,0,no_present_contributors_or_missing_bridges
+44,2019,622F,Bobiniers qualifiés,0.492397,1,0,0,no_present_contributors_or_missing_bridges
+59,2018,673B,Ouvriers de production non qualifiés travaillant par formage de métal,0.491149,1,6,0,no_missing_bridges
+31,2023,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.491019,1,0,0,no_present_contributors_or_missing_bridges
+11,2020,311E,Vétérinaires,0.49083,1,2,0,no_missing_bridges
+33,2019,561E,Employés de l'hôtellerie : réception et hall,0.489199,1,3,0,no_missing_bridges
+99,2019,372E,Juristes,0.487247,1,4,0,no_missing_bridges
+971,2020,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.486184,1,0,0,no_present_contributors_or_missing_bridges
+44,2018,473B,"Techniciens de recherche-développement et des méthodes de fabrication en électricité, électromécanique et électronique",0.482685,1,0,1,no_present_contributors
+31,2022,543G,Employés administratifs qualifiés des autres services des entreprises,0.481308,1,0,0,no_present_contributors_or_missing_bridges
+85,2021,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.480593,1,0,0,no_present_contributors_or_missing_bridges
+45,2022,622A,Opérateurs qualifiés sur machines automatiques en production électrique ou électronique,0.475412,1,1,0,no_missing_bridges
+41,2018,623A,"Chaudronniers-tôliers industriels, opérateurs qualifiés du travail en forge, conducteurs qualifiés d'équipement de formage, traceurs qualifiés",0.47504,1,6,0,no_missing_bridges
+34,2020,562A,"Manucures, esthéticiens",0.474999,1,0,0,no_present_contributors_or_missing_bridges
+35,2020,623D,Opérateurs qualifiés sur machine de soudage,0.474992,1,1,0,no_missing_bridges
+33,2022,354E,Artistes de la danse,0.474468,1,0,0,no_present_contributors_or_missing_bridges
+971,2022,433A,Techniciens médicaux,0.474422,1,0,0,no_present_contributors_or_missing_bridges
+66,2021,691F,Ouvriers de l'exploitation forestière ou de la sylviculture,0.474382,1,0,0,no_present_contributors_or_missing_bridges
+45,2018,673C,"Ouvriers non qualifiés de montage, contrôle en mécanique et travail des métaux",0.473846,1,3,0,no_missing_bridges
+90,2019,673B,Ouvriers de production non qualifiés travaillant par formage de métal,0.473517,1,6,0,no_missing_bridges
+971,2018,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.473505,1,0,0,no_present_contributors_or_missing_bridges
+972,2019,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.471337,1,0,0,no_present_contributors_or_missing_bridges
+99,2018,354C,Artistes dramatiques,0.469982,1,0,1,no_present_contributors
+77,2020,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.469838,1,0,0,no_present_contributors_or_missing_bridges
+35,2021,622A,Opérateurs qualifiés sur machines automatiques en production électrique ou électronique,0.469714,1,1,0,no_missing_bridges
+972,2018,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.46861,1,0,0,no_present_contributors_or_missing_bridges
+91,2023,451B,Professions intermédiaires administratives de France Télécom (statut public),0.468342,1,0,0,no_present_contributors_or_missing_bridges
+45,2020,623D,Opérateurs qualifiés sur machine de soudage,0.468028,1,1,0,no_missing_bridges
+99,2023,354C,Artistes dramatiques,0.46776,1,0,1,no_present_contributors
+11,2022,637D,Ouvriers qualifiés divers de type artisanal,0.467154,1,0,0,no_present_contributors_or_missing_bridges
+11,2018,637D,Ouvriers qualifiés divers de type artisanal,0.466275,1,0,0,no_present_contributors_or_missing_bridges
+45,2021,623D,Opérateurs qualifiés sur machine de soudage,0.464724,1,1,0,no_missing_bridges
+95,2020,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.463069,1,0,0,no_present_contributors_or_missing_bridges
+11,2019,637D,Ouvriers qualifiés divers de type artisanal,0.462131,1,0,0,no_present_contributors_or_missing_bridges
+2A,2023,564B,Employés des services divers,0.460029,1,0,0,no_present_contributors_or_missing_bridges
+95,2018,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.458042,1,0,0,no_present_contributors_or_missing_bridges
+34,2019,562A,"Manucures, esthéticiens",0.458027,1,0,0,no_present_contributors_or_missing_bridges
+34,2021,641B,Conducteurs de véhicule routier de transport en commun,0.456377,1,0,0,no_present_contributors_or_missing_bridges
+35,2018,625A,"Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie",0.455583,1,6,0,no_missing_bridges
+972,2021,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.4551,1,0,0,no_present_contributors_or_missing_bridges
+06,2020,656B,Matelots de la marine marchande,0.453282,1,0,0,no_present_contributors_or_missing_bridges
+15,2020,691F,Ouvriers de l'exploitation forestière ou de la sylviculture,0.452042,1,0,0,no_present_contributors_or_missing_bridges
+77,2023,452B,"Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie*",0.451659,1,0,0,no_present_contributors_or_missing_bridges
+34,2022,377A,Cadres de l'hôtellerie et de la restauration,0.451065,1,2,0,no_missing_bridges
+45,2023,623D,Opérateurs qualifiés sur machine de soudage,0.450162,1,1,0,no_missing_bridges
+34,2018,641B,Conducteurs de véhicule routier de transport en commun,0.450107,1,0,0,no_present_contributors_or_missing_bridges
+77,2018,421A,Instituteurs,0.449578,1,0,0,no_present_contributors_or_missing_bridges
+77,2021,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.44763,1,0,0,no_present_contributors_or_missing_bridges
+973,2020,432B,"Masseurs-kinésithérapeutes rééducateurs, salariés",0.446893,1,0,0,no_present_contributors_or_missing_bridges
+83,2019,546B,Agents des services commerciaux des transports de voyageurs et du tourisme,0.446857,1,0,0,no_present_contributors_or_missing_bridges
+972,2020,561C,"Serveurs, commis de restaurant, garçons non qualifiés",0.444099,1,2,0,no_missing_bridges
+2B,2022,564B,Employés des services divers,0.442952,1,0,0,no_present_contributors_or_missing_bridges
+95,2021,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.441813,1,0,0,no_present_contributors_or_missing_bridges
+77,2022,533C,Agents de surveillance du patrimoine et des administrations,0.441217,1,0,0,no_present_contributors_or_missing_bridges
+95,2019,533C,Agents de surveillance du patrimoine et des administrations,0.440973,1,0,0,no_present_contributors_or_missing_bridges
+06,2021,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.440608,1,0,0,no_present_contributors_or_missing_bridges
+77,2019,421A,Instituteurs,0.440586,1,0,0,no_present_contributors_or_missing_bridges
+973,2018,432B,"Masseurs-kinésithérapeutes rééducateurs, salariés",0.440447,1,0,0,no_present_contributors_or_missing_bridges
+33,2023,652B,Dockers,0.439195,1,0,0,no_present_contributors_or_missing_bridges
+83,2020,546B,Agents des services commerciaux des transports de voyageurs et du tourisme,0.43817,1,0,0,no_present_contributors_or_missing_bridges
+2B,2023,562A,"Manucures, esthéticiens",0.437657,1,0,0,no_present_contributors_or_missing_bridges
+2A,2018,531B,Agents des polices municipales*,0.437525,1,0,0,no_present_contributors_or_missing_bridges
+35,2023,622F,Bobiniers qualifiés,0.437517,1,0,0,no_present_contributors_or_missing_bridges
+83,2023,546B,Agents des services commerciaux des transports de voyageurs et du tourisme,0.436594,1,0,0,no_present_contributors_or_missing_bridges
+2A,2021,654C,Conducteurs qualifiés de systèmes de remontées mécaniques,0.435692,1,0,0,no_present_contributors_or_missing_bridges
+2B,2020,564B,Employés des services divers,0.435565,1,0,0,no_present_contributors_or_missing_bridges
+83,2022,546B,Agents des services commerciaux des transports de voyageurs et du tourisme,0.434323,1,0,0,no_present_contributors_or_missing_bridges
+99,2020,373A,Cadres des services financiers ou comptables des grandes entreprises,0.431956,1,6,0,no_missing_bridges
+2A,2022,432B,"Masseurs-kinésithérapeutes rééducateurs, salariés",0.431954,1,0,0,no_present_contributors_or_missing_bridges
+06,2022,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.430527,1,0,0,no_present_contributors_or_missing_bridges
+2B,2021,656B,Matelots de la marine marchande,0.430162,1,1,0,no_missing_bridges
+2A,2020,562A,"Manucures, esthéticiens",0.429064,1,0,0,no_present_contributors_or_missing_bridges
+06,2019,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.427156,1,0,0,no_present_contributors_or_missing_bridges
+06,2023,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.426838,1,0,0,no_present_contributors_or_missing_bridges
+06,2018,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.426041,1,0,0,no_present_contributors_or_missing_bridges
+95,2023,644A,Conducteurs de véhicule de ramassage des ordures ménagères,0.424667,1,0,0,no_present_contributors_or_missing_bridges
+973,2019,692A,Marins-pêcheurs et ouvriers de l'aquaculture,0.424203,1,0,0,no_present_contributors_or_missing_bridges
+83,2018,546B,Agents des services commerciaux des transports de voyageurs et du tourisme,0.423809,1,0,0,no_present_contributors_or_missing_bridges
+974,2022,333A,Magistrats*,0.423653,1,0,0,no_present_contributors_or_missing_bridges
+35,2019,625A,"Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie",0.422092,1,6,0,no_missing_bridges
+83,2021,641B,Conducteurs de véhicule routier de transport en commun,0.420661,1,0,0,no_present_contributors_or_missing_bridges
+95,2022,389B,Officiers et cadres navigants techniques et commerciaux de l'aviation civile,0.419603,1,0,0,no_present_contributors_or_missing_bridges
+05,2021,642A,Conducteurs de taxi,0.416244,1,6,0,no_missing_bridges
+2B,2018,562A,"Manucures, esthéticiens",0.410922,1,0,0,no_present_contributors_or_missing_bridges
+974,2018,561C,"Serveurs, commis de restaurant, garçons non qualifiés",0.41019,1,0,2,no_present_contributors
+2B,2019,562A,"Manucures, esthéticiens",0.407353,1,0,0,no_present_contributors_or_missing_bridges
+2A,2019,531B,Agents des polices municipales*,0.407126,1,0,0,no_present_contributors_or_missing_bridges
+36,2020,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.223971,1,1,0,no_missing_bridges
+36,2021,532B,Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)*,0.22188,1,1,0,no_missing_bridges
+87,2020,625D,Opérateurs de la transformation des viandes,0.219154,1,1,0,no_missing_bridges
+87,2019,674B,Ouvriers de production non qualifiés de la transformation des viandes,0.204765,1,0,1,no_present_contributors
+87,2021,625D,Opérateurs de la transformation des viandes,0.195646,1,0,1,no_present_contributors
+87,2018,674B,Ouvriers de production non qualifiés de la transformation des viandes,0.179478,1,0,1,no_present_contributors
+36,2019,626A,"Pilotes d'installation lourde des industries de transformation : métallurgie, production verrière, matériaux de construction",0.121565,1,2,0,no_missing_bridges
+13,2021,532C,Hommes du rang (sauf pompiers militaires)*,0.702984,2,0,1,no_present_contributors
+13,2022,532C,Hommes du rang (sauf pompiers militaires)*,0.692098,2,0,1,no_present_contributors
+13,2020,532C,Hommes du rang (sauf pompiers militaires)*,0.688381,2,0,1,no_present_contributors
+93,2020,376B,Cadres des opérations bancaires,0.678263,2,0,0,no_present_contributors_or_missing_bridges
+69,2019,376A,Cadres des marchés financiers,0.670569,2,0,0,no_present_contributors_or_missing_bridges
+69,2020,376B,Cadres des opérations bancaires,0.665926,2,0,0,no_present_contributors_or_missing_bridges
+93,2018,388D,Ingénieurs et cadres technico-commerciaux en informatique et télécommunications,0.65832,2,6,0,no_missing_bridges
+13,2019,532C,Hommes du rang (sauf pompiers militaires)*,0.656491,2,0,1,no_present_contributors
+69,2022,376A,Cadres des marchés financiers,0.654105,2,0,0,no_present_contributors_or_missing_bridges
+69,2018,376A,Cadres des marchés financiers,0.652935,2,0,0,no_present_contributors_or_missing_bridges
+93,2019,388D,Ingénieurs et cadres technico-commerciaux en informatique et télécommunications,0.650871,2,6,0,no_missing_bridges
+13,2018,532C,Hommes du rang (sauf pompiers militaires)*,0.650706,2,0,1,no_present_contributors
+69,2021,376A,Cadres des marchés financiers,0.648882,2,0,0,no_present_contributors_or_missing_bridges
+69,2023,376B,Cadres des opérations bancaires,0.638799,2,0,0,no_present_contributors_or_missing_bridges
+94,2020,354C,Artistes dramatiques,0.629941,2,0,1,no_present_contributors
+93,2022,388D,Ingénieurs et cadres technico-commerciaux en informatique et télécommunications,0.62714,2,6,0,no_missing_bridges
+94,2018,375A,Cadres de la publicité,0.619643,2,0,1,no_present_contributors
+94,2021,354C,Artistes dramatiques,0.61683,2,0,1,no_present_contributors
+42,2021,625A,"Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie",0.61216,2,6,0,no_missing_bridges
+94,2019,354C,Artistes dramatiques,0.609051,2,0,1,no_present_contributors
+94,2022,354C,Artistes dramatiques,0.607227,2,0,1,no_present_contributors
+76,2019,673A,Ouvriers de production non qualifiés travaillant par enlèvement de métal,0.604849,2,5,0,no_missing_bridges
+01,2020,625B,"Ouvriers qualifiés et agents qualifiés de laboratoire : agroalimentaire, chimie, biologie, pharmacie",0.602695,2,6,0,no_missing_bridges
+42,2018,674E,"Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons",0.59732,2,0,0,no_present_contributors_or_missing_bridges
+42,2023,483A,"Agents de maîtrise en construction mécanique, travail des métaux",0.595419,2,5,0,no_missing_bridges
+94,2023,388B,"Ingénieurs et cadres d'administration, maintenance, support et services aux utilisateurs en informatique",0.592692,2,6,0,no_missing_bridges
+93,2021,543H,Employés administratifs non qualifiés,0.589984,2,0,0,no_present_contributors_or_missing_bridges
+28,2022,628B,"Electromécaniciens, électriciens qualifiés d'entretien : équipements industriels",0.586554,2,6,0,no_missing_bridges
